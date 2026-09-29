@@ -6,10 +6,10 @@
 ### Concept
 - Thème choisi : salle de sport
 - Public cible : accessible à tous, athlètes d'élite, sportif de combat
-- Objectifs du site : offrir le meilleur service possible à toute sorte de  clientèle 
+- Objectifs du site : offrir le meilleur service possible à toute sorte de clientèle 
 
 ### Fonctionnalités prévues
-- Navigation : Accueil, services, inscriptions, contact
+- Navigation : Accueil, services, programme entrainement, inscriptions, contact
 - Sections principales : 
 - Contenus proposés : 
   - renforcement musculaire (individuel)

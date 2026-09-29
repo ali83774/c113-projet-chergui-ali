@@ -6,5 +6,9 @@ h1 {
 }
 
 .début{
-    background-color: lime;
+
+}
+
+.auteur {
+    text-align: right;
 }
