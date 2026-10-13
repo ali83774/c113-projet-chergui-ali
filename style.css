@@ -1,8 +1,11 @@
 body {
-    background-color: #d8f3dc;
+    background-color: black;
+    color: white;
 }
 h1 {
-    background-color: lime;
+    background-color: black;
+    padding : 25px;
+    color: white;
 }
 
 .début{
@@ -11,4 +14,28 @@ h1 {
 
 .auteur {
     text-align: right;
+}
+
+.logo {
+    width: 100%;
+    height: 140px;
+    display: block;
+    object-fit: contain;
+    background: white;
+}
+.ring {
+    width: 100%;
+    height: 160px;
+    display: block;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+
+
+
+footer {
+    background-color : black;
+    color : white;
+    padding : 10px;
 }
