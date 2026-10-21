@@ -1,6 +1,7 @@
 body {
     background-color: black;
     color: white;
+    margin: 0;
 }
 h1 {
     background-color: black;
@@ -8,10 +9,10 @@ h1 {
     color: white;
 }
 
-.début{
-
+header p {
+    margin-left : 1rem;
+    margin-right : 1rem;
 }
-
 .auteur {
     text-align: right;
 }
@@ -24,6 +25,9 @@ h1 {
     background: white;
 }
 
+main {
+    padding : 1rem;
+}
 
 
 
