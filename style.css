@@ -12,8 +12,29 @@ h1 {
 header {
     background-color: black;
 }
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    gap:1rem;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #38352b;
+}
 
+.logo {
+    display: flex;
+    width: auto;
+    margin: 0;
+}
 
+.menu ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
 
 .auteur {
     text-align: right;
