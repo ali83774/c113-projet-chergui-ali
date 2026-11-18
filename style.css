@@ -9,10 +9,12 @@ h1 {
     color: white;
 }
 
-header p {
-    margin-left : 1rem;
-    margin-right : 1rem;
+header {
+    background-color: black;
 }
+
+
+
 .auteur {
     text-align: right;
 }
@@ -22,7 +24,6 @@ header p {
     height: 140px;
     display: block;
     object-fit: contain;
-    background: white;
 }
 
 main {
