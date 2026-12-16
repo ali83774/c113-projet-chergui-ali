@@ -63,10 +63,19 @@ main {
 
 
 
-
-
 footer {
     background-color : black;
     color : white;
     padding : 10px;
 }
+
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.presentation .texte {
+    flex: 1;
+}
+
